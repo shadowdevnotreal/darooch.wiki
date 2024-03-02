@@ -1,3 +1,5 @@
+# Buscador is a free Linux Virtual Machine that is pre-configured for online investigators
+
 Buscador is a free Linux Virtual Machine that is pre-configured for online investigators. It was developed by David Westcott and myself, and distributions are maintained at https://inteltechniques.com/buscador/index.html. We also released a podcast today about this new release, which can be found at https://soundcloud.com/user-98066669/109-privacy-news-buscador-20-release. Download links and install instructions can be found at https://inteltechniques.com/buscador/index.html. The current build is under 5GB and includes the following resources:
 
 * Custom Firefox Browser & Add-Ons
